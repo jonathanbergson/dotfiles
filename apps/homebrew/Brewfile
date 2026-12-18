@@ -13,7 +13,6 @@ cask "font-ubuntu-nerd-font"
 
 # Web browsers
 cask "brave-browser"
-cask "chromium"
 cask "firefox"
 cask "google-chrome"
 cask "microsoft-edge"
@@ -35,18 +34,29 @@ brew "git"
 brew "stow"
 brew "tmux"
 brew "tree"
-cask "alacritty"
+# cask "alacritty"
+
+# AI tools
+cask "anythingllm"
+cask "github-copilot-app"
+cask "ollama-app"
+cask "stablyai/orca/orca"
 
 # Development tools
 brew "mise"
 brew "neovim"
-# cask "cursor"
-# cask "jetbrains-toolbox"
+cask "grok-build-app"
 cask "docker-desktop"
 cask "insomnia"
+cask "jetbrains-toolbox"
 cask "postman"
 cask "visual-studio-code"
 cask "zed"
+
+# Development terminal tools
+brew "gh"
+cask "claude-code"
+cask "copilot-cli"
 
 # Game development tools
 ## 3D modeling and game engines
@@ -69,10 +79,9 @@ brew "mas"
 brew "tailscale"
 cask "1password"
 cask "adobe-acrobat-reader"
-cask "balenaetcher"
+cask "etcher"
 cask "caffeine"
 # cask "calibre"
-cask "fedora-media-writer"
 cask "localsend"
 cask "lucianodiisouza/voulum/voulum", trusted: true
 cask "onlyoffice"

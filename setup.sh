@@ -188,6 +188,7 @@ install_macos_homebrew_and_brewfile() {
 
   command -v brew >/dev/null 2>&1 || log_error "Homebrew foi instalado, mas brew não está no PATH."
   log_step "Instalando pacotes do Brewfile no macOS"
+  echo ""
   if ! brew bundle --file="$SCRIPT_DIR/apps/homebrew/Brewfile"; then
     BREW_BUNDLE_FAILED=1
     log_warning "Falha ao instalar um ou mais pacotes do Brewfile; continuando as demais etapas."
