@@ -16,6 +16,7 @@ _darcs
 .gitmodules
 
 .DS_Store
+backgrounds
 
 .+~          # emacs backup files
 #.*#       # emacs autosave files
